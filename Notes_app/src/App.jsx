@@ -38,7 +38,7 @@ const App = () => {
 
       <div className=' md:border-l border-gray-400 md:w-1/2 h-screen px-4 py-5'>
         <div>
-          <h3 className='text-3xl font-bold '>Your Notes</h3>
+          <h3 className='text-3xl font-bold '>Recent Notes</h3>
         </div>
         <div className='flex flex-wrap pt-5 pb-7 gap-3 h-[90%] overflow-auto '>
           {tasks.map(function(elem,idx){
